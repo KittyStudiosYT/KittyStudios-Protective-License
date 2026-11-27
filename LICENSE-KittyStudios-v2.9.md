@@ -1,4 +1,4 @@
-[KittyStudios Protective License - Version 2.6 - October 11, 2026 - 1:48 PM]
+[KittyStudios Protective License - Version 2.9 - November 27, 2026 - 3:30 PM]
 
 Copyright © KittyStudios and its individual members, 2024-2026
 
@@ -91,6 +91,9 @@ Modified versions must:
 - Not be sold, monetized, or included in paid distributions
 - Clearly indicate that they are modified and not official releases
 
+If you wish to include KittyStudios assets inside a separate project or mod released under a different license, 
+you must obtain prior written permission as described in Section 3 and give clear credit to KittyStudios (or the specific creator) in the project's credits, description, and documentation.
+
 ----------------------------------------
 6. ATTRIBUTION
 ----------------------------------------
@@ -143,3 +146,16 @@ IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
 DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
 OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR THE USE
 OR OTHER DEALINGS IN THE WORK.
+
+----------------------------------------
+11. CONTACT
+----------------------------------------
+
+To request written permission under this license, or for licensing
+inquiries, contact KittyStudios at:
+
+Studio Email:  [KittyStudios-YT@outlook.com](mailto:KittyStudios-YT@outlook.com)
+
+If your request is for a specific asset created by an individual studio
+member, include the asset name and the member's name or handle in your
+message so the request can be directed to them.
